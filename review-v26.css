@@ -1,0 +1,35 @@
+.everyday-heading{padding:1.05em .45em .85em;margin:0;text-align:center;background:#0c0a09;color:#fff;font-size:clamp(22px,4.6vw,42px);line-height:1.25;font-weight:900;letter-spacing:.02em}
+.everyday-heading span{color:#ffa04b}
+.structure-update,.reveal-update,.bend-update{position:relative;margin:0;isolation:isolate;overflow:hidden;container-type:inline-size}
+.structure-panel{position:absolute;inset:33.87% 5.13% 8.68% 32.57%;clip-path:polygon(12.3% 0,100% 0,87.7% 100%,0 100%);background:radial-gradient(ellipse at 51% 55%,#fff8e8 0%,#eae0d4 42%,transparent 79%),linear-gradient(137deg,#9b8272,#e7d9c8 53%,#aa9282)}
+.structure-product{position:absolute;height:52%;width:auto;max-width:none;left:62.8%;top:36%;transform:translateX(-50%);filter:drop-shadow(.65cqw .85cqw .65cqw #37261850)}
+.reveal-update{aspect-ratio:2/3;background:radial-gradient(ellipse 39% 30% at 72% 70%,#342218 0%,#1a1310 48%,#000 100%);color:#fff}
+.reveal-art{position:absolute;inset:0;width:100%;clip-path:polygon(0 0,100% 0,100% 37%,77% 37%,77% 38.7%,55% 39.5%,50% 44.7%,0 47%)}
+.reveal-sweep{position:absolute;inset:0;width:100%;height:100%}
+.reveal-product{position:absolute;height:54%;width:auto;max-width:none;top:40.1%;left:67%;transform:translateX(-50%);filter:drop-shadow(1cqw 1cqw 2cqw #0008)}
+.reveal-update figcaption{position:absolute;bottom:4.6%;left:5.4%;margin:0;font-size:3.4cqw;font-weight:900;line-height:1.35}
+.reveal-update figcaption strong{font-size:3.8cqw;color:#ffa34b}
+.bend-update{margin:35px 0}
+.bend-update figcaption{position:absolute;inset:0 0 auto;height:23.5%;padding:3.25cqw 5.5cqw 0;color:#f9f1e3;background:radial-gradient(ellipse at 0% 100%,#522409 0%,#25150b 16%,#110e0a 38%,#080706 74%);text-align:left;font-weight:900;line-height:1.2}
+.bend-update figcaption span{display:block;color:#f3a649;font-size:2.5cqw;line-height:1.2;letter-spacing:.035em}
+.bend-update figcaption span:before{content:"";display:inline-block;width:3.2cqw;height:2px;background:#f3a649;vertical-align:middle;margin-right:1.25cqw}
+.bend-update figcaption strong{display:block;margin-top:2.05cqw;font-size:6.65cqw;white-space:nowrap;letter-spacing:.01em}
+
+@media(max-width:600px){.project-summary .title-break{display:initial}.project-summary .title-product{white-space:nowrap;font-size:clamp(19px,5.5vw,22px)}}
+/* Hand-shaped contours and vertical lettering, composed to each panel. */
+.scene-ink{position:absolute;isolation:isolate;display:grid;place-items:center;z-index:1;margin:0}
+.scene-ink svg{width:100%;height:100%;position:absolute;inset:0;overflow:visible;z-index:-1}
+.scene-ink path{fill:#fffdf8;stroke:#211c16;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.scene-ink p{margin:0;color:#242019;writing-mode:vertical-rl;display:flex;flex-direction:column;align-items:flex-start;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif;font-weight:700;font-size:clamp(12px,3.72cqw,29px);line-height:1.19;letter-spacing:.015em}
+.scene-ink p span{white-space:nowrap}
+.ink-stairs{left:45%;top:8.5%;width:38%;height:21%}
+.ink-stairs p{transform:translateX(5%);}
+.ink-seiza{left:62%;top:45%;width:33%;height:18.4%}
+.ink-seiza p{transform:translate(4%,1%)}
+.ink-seiza p span:first-child{font-weight:900}
+.ink-movement{left:5.3%;top:69%;width:28%;height:18.5%}
+.ink-movement p{transform:translate(-8%,1%)}
+.everyday-scenes .scene-label{font-size:clamp(11px,2.95cqw,24px);border-left:0;border-radius:0;background:#1e1912ed;color:#ffbe81;padding:.34em .58em;letter-spacing:.04em}
+.everyday-scenes .scene-stairs{top:2.8%}
+.everyday-scenes .scene-seiza{top:38.8%}
+.everyday-scenes .scene-movement{top:92.4%}
